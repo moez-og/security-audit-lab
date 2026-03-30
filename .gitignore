@@ -1,0 +1,15 @@
+# Fichiers sensibles à ne pas publier
+*.pcap
+*.cap
+screenshots/private/
+reports/raw/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
